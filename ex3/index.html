@@ -4,53 +4,64 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Soup Menu</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/styles.css">
 </head>
 
 <body>
     <main class="container py-5">
-        <div class="row g-5">
-            <div class="col-lg-4 col-sm-12">
-                <div class="card border-primary">
-                    <div class="card-header fs-3 bg-info">
+        <h1 class="text-center mb-4">Soup Menu</h1>
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-4">
+                <div class="card menu-card h-100">
+                    <div class="card-header">
                         Dish 1
-                        <span class="fs-4 float-end rounded-circle bg-danger px-3">X</span>
                     </div>
-                    <div class="card-body text-center" style="background-color: rgb(231, 227, 222);">
-                        <img src="assets/c1.jpg" class="mb-3 rounded" alt="" height="400px" width="350px">
-                        <span class="fs-4">Chicken Udon Noodle Soup</span>
+                    <img src="assets/c1.jpg" class="dish-photo" alt="">
+                    <div class="card-body d-flex flex-column">
+                        <h2 class="h5">Chicken Udon Noodle Soup</h2>
+                        <p class="mb-0">Thick udon noodles and chicken in a savory broth.</p>
+                        <p class="dish-score mt-auto mb-0 pt-3">
+                            <span class="stars" style="--fill: 90%;" aria-hidden="true">★★★★★</span>
+                            <span>4.5/5</span>
+                        </p>
                     </div>
                 </div>
             </div>
-             <div class="col-lg-4 col-sm-12">
-                <div class="card border-primary">
-                    <div class="card-header fs-3 bg-info">
+            <div class="col-md-6 col-lg-4">
+                <div class="card menu-card h-100">
+                    <div class="card-header">
                         Dish 2
-                        <span class="fs-4 float-end rounded-circle bg-danger px-3">X</span>
                     </div>
-                    <div class="card-body text-center" style="background-color: rgb(231, 227, 222);">
-                        <img src="assets/c2.png" class="mb-3 rounded" alt="" height="400px" width="350px">
-                        <span class="fs-4">Asian Chicken Ramen</span>
-                        
+                    <img src="assets/c2.png" class="dish-photo" alt="">
+                    <div class="card-body d-flex flex-column">
+                        <h2 class="h5">Asian Chicken Ramen</h2>
+                        <p class="mb-0">Ramen noodles with chicken in a flavorful broth.</p>
+                        <p class="dish-score mt-auto mb-0 pt-3">
+                            <span class="stars" style="--fill: 94%;" aria-hidden="true">★★★★★</span>
+                            <span>4.7/5</span>
+                        </p>
                     </div>
                 </div>
             </div>
-             <div class="col-lg-4 col-sm-12">
-                <div class="card border-primary">
-                    <div class="card-header fs-3 bg-info">
+            <div class="col-md-6 col-lg-4">
+                <div class="card menu-card h-100">
+                    <div class="card-header">
                         Dish 3
-                        <span class="fs-4 float-end rounded-circle bg-danger px-3">X</span>
                     </div>
-                    <div class="card-body text-center" style="background-color: rgb(231, 227, 222);">
-                        <img src="assets/c3.png" class="mb-3 rounded" alt="" height="400px" width="350px">
-                        <span class="fs-4">Hearty Beef and Vegetable Soup</span>
+                    <img src="assets/c3.png" class="dish-photo" alt="">
+                    <div class="card-body d-flex flex-column">
+                        <h2 class="h5">Hearty Beef and Vegetable Soup</h2>
+                        <p class="mb-0">Tender beef and mixed vegetables in a rich broth.</p>
+                        <p class="dish-score mt-auto mb-0 pt-3">
+                            <span class="stars" style="--fill: 92%;" aria-hidden="true">★★★★★</span>
+                            <span>4.6/5</span>
+                        </p>
                     </div>
                 </div>
             </div>
         </div>
     </main>
 </body>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.bundle.min.js"></script>
-
 </html>

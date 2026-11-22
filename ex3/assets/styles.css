@@ -1,10 +1,38 @@
 body {
-    color: #322525;
-    font-family: 'Courier New', Courier, monospace;
-    font-size: 1rem;
+    background: #f8f3eb;
+    color: #35281e;
 }
 
-.menu-item {
-    height: 400px!important;
+.menu-card {
+    overflow: hidden;
+    border: 1px solid #e2d6c8;
+    border-radius: 16px;
+    box-shadow: 0 6px 18px #35281e12;
 }
 
+.menu-card .card-header {
+    background: #f1e4d4;
+    color: #60432d;
+    font-weight: 600;
+}
+
+.dish-photo {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.dish-score {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 600;
+}
+
+.stars {
+    background: linear-gradient(to right, #a86600 var(--fill), #cbbeb0 var(--fill));
+    background-clip: text;
+    color: transparent;
+    font-size: 1.2rem;
+}
