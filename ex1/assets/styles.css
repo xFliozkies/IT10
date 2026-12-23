@@ -3,19 +3,24 @@
 }
 
 body {
+    padding: 1rem;
+    background-color: #f2eded;
     color: #131212;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 .container {
-    margin: auto;
-    margin-left: 20%;
-    margin-right: 20%;
-    margin-top: 75px;
+    max-width: 56rem;
+    margin: 3rem auto;
     border: 1px solid rgb(243, 197, 197);
     padding: 1rem;
     border-radius: 2rem;
-    background-color: rgb(122, 121, 120);
+    background-color: #ded5d5;
+}
+
+h1,
+h2 {
+    color: #542846;
 }
 
 .text-center {
@@ -25,7 +30,7 @@ body {
 .bio {
     font-size: 1.2rem;
     text-align: justify;
-    padding: 0 5rem;
+    padding: 0 clamp(0rem, 5vw, 5rem);
 }
 
 .box {
@@ -33,20 +38,24 @@ body {
 }
 
 .list {
-    margin-left: 45%;
+    width: fit-content;
+    margin-inline: auto;
 }
 
 .sub-title {
     margin-bottom: 0.4rem;
 }
 
-a {
-    text-decoration: none;
+.social-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
 }
 
 .btn {
-    height: 3rem;
-    width: 10rem;
+    padding: 0.75rem 1rem;
+    text-decoration: none;
     font-size: 15px;
     border: 1px solid rgba(0, 0, 0, 0);
     border-radius: 4px;
@@ -63,7 +72,7 @@ a {
 }
 
 .btn-ins {
-    background-color: rgb(192, 115, 223);
+    background-color: #8234a0;
 }
 
 .btn-tt {
